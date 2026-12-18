@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sai Gayathri Prakash</title>
+  <meta name="description" content="Portfolio, resume and writing">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&family=Work+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Home stage: the video + tracker overlay persist across routes so the stream never reloads -->
+  <div id="stage" class="stage">
+    <div class="video-frame" id="videoFrame">
+      <video id="heroVideo" muted playsinline loop autoplay preload="auto" crossorigin="anonymous"></video>
+      <canvas id="trackerCanvas"></canvas>
+      <div class="hud" id="hud"></div>
+      <button class="tracker-toggle" id="trackerToggle" type="button" title="toggle blob tracker">tracker: on</button>
+      <p class="video-notice" id="videoNotice" hidden></p>
+    </div>
+
+    <h1 class="big-name" id="bigName" tabindex="0" aria-haspopup="true" aria-controls="menu"></h1>
+
+    <nav class="menu" id="menu" aria-label="main"></nav>
+    <p class="credit" id="credit"></p>
+  </div>
+
+  <a class="go-back" id="goBack" href="#/"><span class="arrow">⟵</span> go back</a>
+  <main id="page" class="page" tabindex="-1"></main>
+
+  <script src="content.js"></script>
+  <script src="js/markdown.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
